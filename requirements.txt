@@ -1,0 +1,8 @@
+streamlit>=1.36
+streamlit-autorefresh>=1.0.1
+pyserial>=3.5
+pandas>=2.0
+plotly>=5.20
+streamlit-webrtc>=0.47.0
+av>=12.0.0
+numpy>=1.26.0

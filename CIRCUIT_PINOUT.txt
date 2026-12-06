@@ -1,0 +1,23 @@
+WAKE-UP DUTY CYCLING — PINOUT
+
+Arduino Uno R3 (both physical and Wokwi circuit)
+- Push button: D3 to GND (INPUT_PULLUP)
+- Green LED: D8 -> 330 ohm resistor -> LED anode; LED cathode -> GND
+- Red LED: D9 -> 330 ohm resistor -> LED anode; LED cathode -> GND
+- Buzzer: D10 -> buzzer positive; buzzer negative -> GND
+- A0: sound input
+
+WOKWI SIMULATION ONLY:
+- No potentiometer or analog sound-sensor component is fitted to A0.
+- Laptop browser microphone PCM is converted by app.py to 10-bit samples
+  (0..1023, silence centered near 512), sent over the Wokwi RFC2217 bridge,
+  and consumed by firmware/wokwi_sim/wokwi_sim.ino as virtual A0 readings.
+- This is a software-injected A0 source; it is not an electrical wire from the
+  laptop microphone to the Uno pin.
+
+PHYSICAL ARDUINO:
+- Use the original firmware/field_sensor_node/field_sensor_node.ino.
+- Connect the real analog sound sensor AO to A0, VCC to 5V, GND to GND.
+- app.py uploads ONLY this original physical sketch in Physical Arduino mode.
+- Wokwi-only changes are isolated in firmware/wokwi_sim and never uploaded
+  to the physical Arduino by this application.
