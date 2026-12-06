@@ -188,11 +188,6 @@ This project explores:
 - Python-based hardware monitoring.
 - Basic sensor signal processing.
 
-## License
-
-This project is intended for educational and learning purposes. Add a license file if you want to define how others may use, modify or distribute the code.
-
-
 ## Laptop microphone in Wokwi (simulation-only)
 
 The Wokwi diagram no longer contains a potentiometer. In Wokwi mode, the browser microphone is captured with WebRTC; `app.py` converts the PCM waveform to 10-bit ADC samples and sends batches over the Wokwi RFC2217 serial bridge. The separate `firmware/wokwi_sim/wokwi_sim.ino` consumes those samples as virtual A0 readings. Silence is centered near 512; sound moves the readings above and below 512.
