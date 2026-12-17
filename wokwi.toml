@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = 'build/wokwi_sim.ino.hex'
+elf = 'build/wokwi_sim.ino.elf'
+rfc2217ServerPort = 4000

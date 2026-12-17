@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "author": "Wake-Up Duty Cycling Project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 40,
+      "left": 20,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": -80,
+      "left": 350,
+      "attrs": {
+        "color": "blue",
+        "xray": "1"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "green1",
+      "top": -100,
+      "left": 570,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "red1",
+      "top": 10,
+      "left": 570,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rg",
+      "top": -90,
+      "left": 500,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "rr",
+      "top": 20,
+      "left": 500,
+      "rotate": 90,
+      "attrs": {
+        "value": "330"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzz1",
+      "top": 150,
+      "left": 570,
+      "attrs": {
+        "volume": "0.1"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "uno:3",
+      "btn1:1.l",
+      "green",
+      []
+    ],
+    [
+      "btn1:2.l",
+      "uno:GND.1",
+      "black",
+      []
+    ],
+    [
+      "uno:8",
+      "rg:1",
+      "green",
+      []
+    ],
+    [
+      "rg:2",
+      "green1:A",
+      "green",
+      []
+    ],
+    [
+      "green1:C",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:9",
+      "rr:1",
+      "red",
+      []
+    ],
+    [
+      "rr:2",
+      "red1:A",
+      "red",
+      []
+    ],
+    [
+      "red1:C",
+      "uno:GND.2",
+      "black",
+      []
+    ],
+    [
+      "uno:10",
+      "buzz1:1",
+      "purple",
+      []
+    ],
+    [
+      "buzz1:2",
+      "uno:GND.2",
+      "black",
+      []
+    ]
+  ],
+  "dependencies": {}
+}
